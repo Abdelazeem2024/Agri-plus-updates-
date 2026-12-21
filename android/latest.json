@@ -1,12 +1,12 @@
 {
   "product": "agri-plus",
   "platform": "android",
-  "version": "1.7.45",
-  "versionCode": 1070450,
-  "publishedAt": "2026-12-20T16:20:56Z",
-  "expiresAt": "2027-03-20T16:20:56Z",
-  "url": "https://abdelazeem2024.github.io/Agri-plus-updates-/android/agri-plus-1.7.45.apk",
-  "size": 15389578,
-  "sha256": "9d9ce5eb3b29d85e39cc91aa45d1aa06ad3db6933b6374189e6a534ed3791d88",
-  "signature": "19rRYZro1WFhB5SKDjsIBiXvr84PF+GhXgH99QDMymW8HyrZFN6yJ7t2U7tgSEhd8qd3gsMxaj2jQaRrnF0HCg=="
+  "version": "1.7.46",
+  "versionCode": 1070460,
+  "publishedAt": "2026-12-21T21:28:37Z",
+  "expiresAt": "2027-03-21T21:28:37Z",
+  "url": "https://abdelazeem2024.github.io/Agri-plus-updates-/android/agri-plus-1.7.46.apk",
+  "size": 15394300,
+  "sha256": "c0ecb862e37600c6ad668c4e4cb0ca507dd97c29c7d1bf888ddf2cec5d061a12",
+  "signature": "Mgq8WsSvRsdxv5dDEJEDrIlcbKcgXXEVdTVXLYeHfK85XAnNKm3uSedEHnkt05qVjX7mej0dieaR+gVMLMwsBg=="
 }
